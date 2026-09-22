@@ -1,16 +1,10 @@
 return {
   {
-    "neanias/everforest-nvim",
-    version = false,
+    "jacoborus/tender.vim",
     lazy = false,
-    priority = 1000, -- Make sure it loads before everything else
+    priority = 1000,
     config = function()
-      require("everforest").setup({
-        background = "soft", -- Choose between "hard", "medium", or "soft"
-        ui_contrast = "low", -- Choose between "low" or "high"
-      })
-      
-      vim.cmd([[colorscheme everforest]])
+      vim.cmd([[colorscheme tender]])
     end,
   },
 }

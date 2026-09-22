@@ -13,9 +13,10 @@ return {
       vtsls = {},
 
       -- languages
-      -- gopls = {},
+      gopls = {},
       lua_ls = {},
       jdtls = {},
+      elixirls = {},
 
       -- docs
       marksman = {},
