@@ -10,13 +10,13 @@ return {
       yamlls = {},
 
       -- js/ts
-      vtsls = {},
+      -- vtsls = {},
 
       -- languages
       gopls = {},
       lua_ls = {},
       jdtls = {},
-      elixirls = {},
+      -- elixirls = {},
 
       -- docs
       marksman = {},
